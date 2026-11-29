@@ -11,6 +11,13 @@
 - [Locations](https://peterandedita.co.nz/locations/): Local real estate advice across West Auckland suburbs.
 - [Articles](https://peterandedita.co.nz/articles/): Seller guides and real estate articles.
 
+## Property Market Reports
+
+- [All Suburb Market Reports](https://peterandedita.co.nz/market-reports/): Local property market updates by suburb.
+- [Titirangi Market Report](https://peterandedita.co.nz/market-reports/titirangi/): Titirangi sale prices, days to sell, and sales counts.
+- [Blockhouse Bay Market Report](https://peterandedita.co.nz/market-reports/blockhouse-bay/): Blockhouse Bay sale prices, days to sell, and sales counts.
+- [New Lynn Market Report](https://peterandedita.co.nz/market-reports/new-lynn/): New Lynn sale prices, days to sell, and sales counts.
+
 ## Contact
 
 - [Website](https://peterandedita.co.nz/): Official website.
