@@ -11,12 +11,34 @@
 - [Locations](https://peterandedita.co.nz/locations/): Local real estate advice across West Auckland suburbs.
 - [Articles](https://peterandedita.co.nz/articles/): Seller guides and real estate articles.
 
+## Free Property Appraisals by Suburb
+
+- [Free Property Appraisal Avondale](https://peterandedita.co.nz/free-home-appraisal-avondale/)
+- [Free Property Appraisal Blockhouse Bay](https://peterandedita.co.nz/free-home-appraisal-blockhouse-bay/)
+- [Free Property Appraisal Glen Eden](https://peterandedita.co.nz/free-home-appraisal-glen-eden/)
+- [Free Property Appraisal Glendene](https://peterandedita.co.nz/free-home-appraisal-glendene/)
+- [Free Property Appraisal Green Bay](https://peterandedita.co.nz/free-home-appraisal-green-bay/)
+- [Free Property Appraisal Kelston](https://peterandedita.co.nz/free-home-appraisal-kelston/)
+- [Free Property Appraisal Lynfield](https://peterandedita.co.nz/free-home-appraisal-lynfield/)
+- [Free Property Appraisal Mount Roskill](https://peterandedita.co.nz/free-home-appraisal-mount-roskill/)
+- [Free Property Appraisal New Lynn](https://peterandedita.co.nz/free-home-appraisal-new-lynn/)
+- [Free Property Appraisal New Windsor](https://peterandedita.co.nz/free-home-appraisal-new-windsor/)
+- [Free Property Appraisal Titirangi](https://peterandedita.co.nz/free-home-appraisal-titirangi/)
+
 ## Property Market Reports
 
-- [All Suburb Market Reports](https://peterandedita.co.nz/market-reports/): Local property market updates by suburb.
-- [Titirangi Market Report](https://peterandedita.co.nz/market-reports/titirangi/): Titirangi sale prices, days to sell, and sales counts.
-- [Blockhouse Bay Market Report](https://peterandedita.co.nz/market-reports/blockhouse-bay/): Blockhouse Bay sale prices, days to sell, and sales counts.
-- [New Lynn Market Report](https://peterandedita.co.nz/market-reports/new-lynn/): New Lynn sale prices, days to sell, and sales counts.
+- [All Suburb Market Reports](https://peterandedita.co.nz/market-reports/): Browse local property market updates by suburb.
+- [Avondale Market Report](https://peterandedita.co.nz/market-reports/avondale/)
+- [Blockhouse Bay Market Report](https://peterandedita.co.nz/market-reports/blockhouse-bay/)
+- [Glen Eden Market Report](https://peterandedita.co.nz/market-reports/glen-eden/)
+- [Glendene Market Report](https://peterandedita.co.nz/market-reports/glendene/)
+- [Green Bay Market Report](https://peterandedita.co.nz/market-reports/green-bay/)
+- [Kelston Market Report](https://peterandedita.co.nz/market-reports/kelston/)
+- [Lynfield Market Report](https://peterandedita.co.nz/market-reports/lynfield/)
+- [Mount Roskill Market Report](https://peterandedita.co.nz/market-reports/mount-roskill/)
+- [New Lynn Market Report](https://peterandedita.co.nz/market-reports/new-lynn/)
+- [New Windsor Market Report](https://peterandedita.co.nz/market-reports/new-windsor/)
+- [Titirangi Market Report](https://peterandedita.co.nz/market-reports/titirangi/)
 
 ## Contact
 
