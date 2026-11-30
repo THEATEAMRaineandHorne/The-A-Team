@@ -27,6 +27,7 @@
       --charcoal: #4D4E50;
       --gold: #E1AA14;
       --gold-dark: #b8870f;
+      --gold-text: #795600;
       --light: #f7f6f2;
       --white: #ffffff;
       --text: #222222;
@@ -538,7 +539,7 @@
 
     .stat strong {
       display: block;
-      color: var(--gold-dark);
+      color: var(--gold-text);
       font-size: 28px;
       line-height: 1.1;
       margin-bottom: 6px;
@@ -578,14 +579,14 @@
     }
 
     .text-link {
-      color: var(--gold-dark);
+      color: var(--gold-text);
       font-weight: 800;
       text-decoration: underline;
       text-underline-offset: 4px;
     }
 
     .section-light .text-link {
-      color: var(--gold-dark);
+      color: var(--gold-text);
     }
 
     footer {
@@ -803,8 +804,8 @@
 </div>
 <header>
 <div class="container nav">
-<a aria-label="Edita Andrijasevic Raine and Horne Home" class="brand" href="/">
-<img alt="Raine and Horne real estate logo" height="90" loading="eager" src="/images/rh-logo.webp" width="90"/>
+<a class="brand" href="/">
+<img alt="" height="90" loading="eager" src="/images/rh-logo.webp" width="90"/>
 <span class="brand-text">Edita Andrijasevic - Raine &amp; Horne</span>
 </a>
 <button aria-expanded="false" aria-controls="navMenu" aria-label="Open menu" class="nav-toggle" type="button">
@@ -930,8 +931,33 @@
           Reviews are an important part of choosing a real estate agent. They show how an agent communicates, handles pressure and supports clients through the selling or buying process.
         </p>
 <!-- Elfsight Google Reviews | THE A-TEAM REVIEWS -->
-<script async="" src="https://elfsightcdn.com/platform.js"></script>
 <div class="elfsight-app-34088271-82e1-4cab-9136-f9e1296fc7d5" data-elfsight-app-lazy=""></div>
+<script>
+  (() => {
+    const reviews = document.getElementById('client-reviews');
+
+    function loadReviews() {
+      const script = document.createElement('script');
+      script.src = 'https://elfsightcdn.com/platform.js';
+      script.async = true;
+      document.head.append(script);
+    }
+
+    if (!('IntersectionObserver' in window)) {
+      loadReviews();
+      return;
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        observer.disconnect();
+        loadReviews();
+      }
+    }, { rootMargin: '400px 0px' });
+
+    observer.observe(reviews);
+  })();
+</script>
 </div>
 </section>
 <section class="section section-light">
