@@ -26,7 +26,8 @@
   <meta name="twitter:title" content="Areas Edita Serves in West Auckland | Edita Andrijasevic">
   <meta name="twitter:description" content="West Auckland property appraisal and selling advice from Edita Andrijasevic - Raine &amp; Horne.">
   <meta name="twitter:image" content="https://peterandedita.co.nz/images/locations-west-auckland-map-hero.webp">
-  <link rel="preload" as="image" href="/images/locations-west-auckland-map-hero.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/images/locations-west-auckland-map-hero-560.webp" type="image/webp" media="(width <= 560px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/images/locations-west-auckland-map-hero.webp" type="image/webp" media="(width > 560px)" fetchpriority="high">
   <link rel="preload" href="/fonts/raine-horne-regular.ttf" as="font" type="font/ttf" crossorigin>
   <style>
     @font-face {
@@ -1103,16 +1104,18 @@
   </div>
   <main>
     <section class="hero">
-      <img
-        src="/images/locations-west-auckland-map-hero.webp"
-        sizes="100vw"
-        alt="West Auckland suburb map showing local areas served by Edita Andrijasevic, Raine and Horne"
-        class="hero-bg"
-        width="1400"
-        height="600"
-        loading="eager"
-        fetchpriority="high"
-        decoding="async">
+      <picture>
+        <source media="(width <= 560px)" srcset="/images/locations-west-auckland-map-hero-560.webp" type="image/webp">
+        <img
+          src="/images/locations-west-auckland-map-hero.webp"
+          alt="West Auckland suburb map showing local areas served by Edita Andrijasevic, Raine and Horne"
+          class="hero-bg"
+          width="700"
+          height="300"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async">
+      </picture>
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <div class="hero-copy">
