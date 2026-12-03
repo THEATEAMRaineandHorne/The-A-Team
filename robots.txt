@@ -1,8 +1,4 @@
-# Content Signals — see https://developers.cloudflare.com/bots/additional-configurations/managed-robots-txt/
-# search: index & link with excerpts | ai-input: real-time AI answers/RAG | ai-train: model training | use: reuse scope
-
 User-agent: *
-Content-Signal: search=yes, ai-train=no, use=reference
 Allow: /
 
 # --- Block AI-training crawlers ---
