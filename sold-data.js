@@ -1,5 +1,15 @@
 const soldProperties = [
   {
+    label: "New Lynn result",
+    title: "9 Caspian Close, New Lynn",
+    details: "3 Bed · 1.5 Bath · 4 Car",
+    status: "Sold",
+    image: "https://trademe.tmcdn.co.nz/photoserver/plus/2330455367.jpg",
+    alt: "9 Caspian Close New Lynn sold property photo",
+    summary: "A renovated freehold cedar home with flexible living, a modern kitchen, a sunny covered deck and established fruit trees, within easy walking distance of LynnMall and New Lynn Train Station.",
+    url: "https://www.raineandhorne.co.nz/blockhousebay/properties/9-caspian-close-new-lynn-0600-auckland"
+  },
+  {
     label: "Blockhouse Bay family result",
     title: "60 Kay Drive, Blockhouse Bay",
     details: "4 Bed · Rumpus · 1 Bath · Garage + Off-street",
