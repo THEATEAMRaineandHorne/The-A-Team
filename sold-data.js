@@ -4,7 +4,7 @@ const soldProperties = [
     title: "9 Caspian Close, New Lynn",
     details: "3 Bed · 1.5 Bath · 4 Car",
     status: "Sold",
-    image: "https://trademe.tmcdn.co.nz/photoserver/plus/2330455367.jpg",
+    image: "https://d3g1fm0n641hm7.cloudfront.net/properties/6650/219792138__1789971318-97387-DJI0797-1843kb.jpg",
     alt: "9 Caspian Close New Lynn sold property photo",
     summary: "A renovated freehold cedar home with flexible living, a modern kitchen, a sunny covered deck and established fruit trees, within easy walking distance of LynnMall and New Lynn Train Station.",
     url: "https://www.raineandhorne.co.nz/blockhousebay/properties/9-caspian-close-new-lynn-0600-auckland"
