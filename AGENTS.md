@@ -35,6 +35,7 @@ Handle these files with extra care:
 - Keep the Google Analytics tag, Google and Bing site-verification tags, and other approved tracking in place.
 - Preserve the free Formspree redirect implementation, including `/js/formspree-redirect.js` and the `generate_lead` event. Do not introduce a paid Formspree plan, alternative form platform, or replacement tracking without approval.
 - Preserve the production canonical domain `https://peterandedita.co.nz/`; do not introduce GitHub Pages URLs into canonicals, schema, sitemap, Open Graph or internal links.
+- `5d9de1fc7f114c1d8a9e0deb785b09ae.txt` at the site root is the IndexNow key file. Do not delete, rename or edit it; IndexNow checks it on every submission.
 
 ## SEO and content
 
@@ -83,6 +84,7 @@ Handle these files with extra care:
 - Report any removed link, section or FAQ, and any drop of more than about 10% in visible word count, and get Peter's approval before publishing.
 - Never put keyword tool data, search volumes or other internal SEO notes in page copy.
 - After each refresh is committed, purge the Cloudflare cache (Caching > Configuration > Purge Everything). Cloudflare holds images for up to a year and chart files keep the same names, so old charts stay live until the cache is purged. Then compare every live chart with GitHub.
+- Once the live site shows the new figures, send every page changed in the refresh to IndexNow with OpenSEO's free `submit_indexnow_urls` tool (project "Edita Andrijasevic Real Estate"): the 11 suburb reports, `https://peterandedita.co.nz/market-reports/`, the fees page, and any other page whose figures changed. Submit only changed pages, never the whole site. IndexNow reaches Bing and other engines, not Google.
 
 ## Verification and hand-off
 
