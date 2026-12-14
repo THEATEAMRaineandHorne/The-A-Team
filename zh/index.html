@@ -24,7 +24,7 @@
     a{color:#704b00}header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
     .wrap{width:min(var(--max),calc(100% - 36px));margin:auto}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
     .brand{color:var(--charcoal);text-decoration:none;font-weight:800;font-size:19px}.brand small{display:block;font-size:12px;letter-spacing:.04em}
-    .switch{font-size:14px;white-space:nowrap}.switch a[aria-current=page]{font-weight:700;color:var(--wine)}
+    .navlinks{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:14px}.navlinks a{text-decoration:none}.switch{font-size:14px;white-space:nowrap}.switch a[aria-current=page]{font-weight:700;color:var(--wine)}
     main{padding:42px 0 72px}.hero{background:var(--wine);color:white;padding:clamp(30px,6vw,72px);border-radius:18px}
     .eyebrow{color:#f7d76a;font-weight:700}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.2;max-width:850px;margin:12px 0 18px}
     .hero p{font-size:18px;max-width:760px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
@@ -34,13 +34,13 @@
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.card{background:#fbfaf7;border:1px solid var(--line);padding:18px;border-radius:10px}
     .facts{display:flex;flex-wrap:wrap;gap:12px}.fact{flex:1 1 180px;background:#fff;padding:18px;border-left:4px solid var(--gold)}
     .note{font-size:13px;color:var(--muted)}footer{background:var(--charcoal);color:white;padding:30px 0}footer a{color:white}
-    @media(max-width:620px){.nav{min-height:64px}.brand{font-size:16px}.hero p{font-size:16px}}
+    @media(max-width:800px){.nav{padding:12px 0;align-items:flex-start;flex-direction:column}.brand{font-size:16px}.navlinks{gap:10px}.hero p{font-size:16px}}
   </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="brand" href="/zh/" aria-label="Edita Andrijasevic 中文首页">Edita Andrijasevic <small>Raine &amp; Horne · 奥克兰房地产服务</small></a>
-  <div class="switch" aria-label="选择语言"><a href="/" lang="en-NZ">English</a> | <a href="/zh/" lang="zh-Hans" aria-current="page">中文</a></div>
+  <nav class="navlinks" aria-label="主导航"><a href="/zh/" aria-current="page">首页</a><a href="/zh/about-edita/">关于 Edita</a><a href="/zh/locations/">服务区域</a><a href="/zh/services/">服务项目</a><a href="/zh/real-estate-agent-west-auckland/">西奥克兰经纪人</a><a href="/zh/free-home-appraisal-west-auckland/">免费房屋评估</a><a href="/zh/amplify-property-marketing/">Amplify™ 推广</a><a href="/zh/contact.html">联系</a><span class="switch" aria-label="选择语言"><a href="/" lang="en-NZ">English</a> | <a href="/zh/" lang="zh-Hans" aria-current="page">中文</a></span></nav>
 </div></header>
 <main class="wrap">
   <section class="hero">
