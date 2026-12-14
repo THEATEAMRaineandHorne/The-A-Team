@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans">
+<head>
+<link as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&amp;fit=crop&amp;w=1800&amp;q=80" rel="preload"/>
+<script defer="" src="/analytics.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="/favicon.ico" rel="icon"/>
+<link href="/images/favicon-the-a-team.webp" rel="icon" sizes="96x96" type="image/webp"/>
+<link href="/images/favicon-the-a-team.webp" rel="shortcut icon" type="image/webp"/>
+<link href="/images/favicon-the-a-team.webp" rel="apple-touch-icon"/>
+<title>Amplify™ AI 房产营销 | Edita Andrijasevic</title>
+<meta content="与 Edita Andrijasevic 一起了解奥克兰房产营销：房屋展示、摄影、房产网站、Amplify 数字广告及买家跟进。" name="description"/>
+<meta content="Amplify property marketing, Raine and Horne Amplify, AI property marketing Auckland, real estate marketing West Auckland, Team Edita Andrijasevic" name="keywords"/>
+<link href="https://peterandedita.co.nz/zh-hans/amplify-property-marketing/" rel="canonical"/>
+  <link href="https://peterandedita.co.nz/amplify-property-marketing/" hreflang="en-NZ" rel="alternate"/>
+  <link href="https://peterandedita.co.nz/zh-hans/amplify-property-marketing/" hreflang="zh-Hans" rel="alternate"/>
+  <link href="https://peterandedita.co.nz/amplify-property-marketing/" hreflang="x-default" rel="alternate"/>
+<meta content="Edita Andrijasevic" property="og:site_name"/>
+<meta content="https://peterandedita.co.nz/images/amplify-edita-andrijasevic-raine-and-horne.webp" property="og:image"/>
+<meta content="https://peterandedita.co.nz/images/amplify-edita-andrijasevic-raine-and-horne.webp" name="twitter:image"/>
+<meta content="zh_CN" property="og:locale"/>
+  <meta content="Amplify™ AI 房产营销 | Edita Andrijasevic" property="og:title"/>
+<meta content="与 Edita Andrijasevic 一起了解奥克兰房产营销：房屋展示、摄影、房产网站、Amplify 数字广告及买家跟进。" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://peterandedita.co.nz/zh-hans/amplify-property-marketing/" property="og:url"/>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --black: #111111;
+      --dark: #1d1d1d;
+      --grey: #4D4E50;
+      --gold: #b08a42;
+      --gold2: #E1AA14;
+      --cream: #d8c9ad;
+      --soft: #f7f4ef;
+      --white: #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--soft);
+      color: #222222;
+      line-height: 1.65;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      line-height: 1.12;
+    }
+
+    p { font-size: 17px; line-height: 1.7; }
+
+    .site-header {
+      background: var(--black);
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .logo {
+      font-size: 18px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    nav a:hover { color: var(--gold2); }
+
+    .hero {
+      background:
+        linear-gradient(rgba(0,0,0,.74), rgba(0,0,0,.60)),
+        url("https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1800&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 90px 8% 82px;
+    }
+
+    .hero-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 46px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--gold2);
+      text-transform: uppercase;
+      letter-spacing: 2.4px;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 6vw, 78px);
+      max-width: 860px;
+      margin-bottom: 24px;
+      letter-spacing: -1px;
+    }
+
+    .hero p {
+      color: #eeeeee;
+      font-size: 20px;
+      max-width: 780px;
+      margin-bottom: 24px;
+    }
+
+    .hero-highlight {
+      border-left: 5px solid var(--gold2);
+      padding-left: 20px;
+      color: white;
+      font-size: 21px;
+      line-height: 1.55;
+      max-width: 760px;
+      margin: 28px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: white;
+      text-decoration: none;
+      padding: 16px 26px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      font-size: 13px;
+      font-weight: bold;
+      border: 1px solid var(--gold);
+      transition: 0.25s ease;
+      text-align: center;
+    }
+
+    .btn:hover {
+      background: #8f6d2e;
+      border-color: #8f6d2e;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: rgba(255,255,255,0.65);
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: var(--black);
+      border-color: white;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .hero-card {
+      background: rgba(17,17,17,0.86);
+      border: 1px solid rgba(255,255,255,0.14);
+      padding: 34px;
+      border-radius: 24px;
+      box-shadow: 0 20px 55px rgba(0,0,0,0.32);
+    }
+
+    .hero-card h2 {
+      color: white;
+      font-size: 32px;
+      margin-bottom: 14px;
+    }
+
+    .hero-card p {
+      font-size: 16px;
+      color: #dddddd;
+      margin-bottom: 18px;
+    }
+
+    .proof-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .proof-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: #f3f3f3;
+      font-size: 15px;
+    }
+
+    .tick {
+      color: var(--gold2);
+      font-weight: bold;
+      font-size: 18px;
+      line-height: 1.2;
+    }
+
+    .stats {
+      background: var(--black);
+      padding: 34px 8%;
+      color: white;
+      border-top: 1px solid rgba(176,138,66,0.35);
+      border-bottom: 1px solid rgba(176,138,66,0.35);
+    }
+
+    .stats-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .stat-card {
+      background: white;
+      color: var(--black);
+      padding: 28px;
+      text-align: center;
+      border-top: 5px solid var(--gold2);
+    }
+
+    .stat-card strong {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 42px;
+      font-weight: 400;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .stat-card span {
+      display: block;
+      color: var(--grey);
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .section {
+      padding: 76px 8%;
+    }
+
+    .section-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .white { background: white; }
+    .soft { background: var(--soft); }
+    .black { background: var(--black); color: white; }
+
+    .section h2 {
+      color: var(--black);
+      font-size: clamp(34px, 4vw, 56px);
+      margin-bottom: 20px;
+    }
+
+    .black h2, .black h3 { color: white; }
+
+    .section p {
+      color: #555555;
+      max-width: 920px;
+      margin-bottom: 18px;
+    }
+
+    .black p { color: #dddddd; }
+
+    .video-box {
+      background: #1d1d1d;
+      border: 1px solid #333333;
+      padding: 30px;
+      text-align: center;
+      border-radius: 22px;
+    }
+
+    .video-box h2 {
+      color: white;
+      font-size: clamp(30px, 4vw, 48px);
+      margin-bottom: 12px;
+    }
+
+    .video-box p {
+      color: #dddddd;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      margin: 26px auto 0;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.35);
+      background: #000000;
+    }
+
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 34px;
+    }
+
+    .benefit-card {
+      background: var(--soft);
+      border-left: 5px solid var(--gold);
+      padding: 30px;
+    }
+
+    .black .benefit-card {
+      background: #1d1d1d;
+      border: 1px solid #333333;
+      border-left: 5px solid var(--gold2);
+    }
+
+    .benefit-card h3 {
+      font-size: 27px;
+      margin-bottom: 12px;
+      color: var(--black);
+    }
+
+    .black .benefit-card h3 { color: white; }
+
+    .benefit-card p {
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .cta-panel {
+      background: var(--cream);
+      padding: 42px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+      margin-top: 38px;
+    }
+
+    .cta-panel h2 {
+      color: var(--black);
+      font-size: clamp(32px, 4vw, 48px);
+      margin-bottom: 10px;
+    }
+
+    .cta-panel p {
+      color: #333333;
+      margin: 0;
+      max-width: 760px;
+    }
+
+    .disclaimer {
+      margin-top: 26px;
+      color: #777777;
+      font-size: 12px;
+      line-height: 1.6;
+      max-width: 1100px;
+    }
+
+    footer {
+      background: #0b0b0b;
+      color: white;
+      padding: 38px 8%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 26px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    footer strong { font-size: 18px; }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer a:hover { color: var(--gold2); }
+
+    .sticky-mobile { display: none; }
+
+    @media(max-width: 980px) {
+      .hero-wrap, .stats-wrap, .benefit-grid, .cta-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding: 68px 6%; }
+
+      .section, .stats {
+        padding-left: 6%;
+        padding-right: 6%;
+      }
+
+      .site-header { display: block; }
+
+      nav { margin-top: 14px; }
+    }
+
+    @media(max-width: 640px) {
+      nav { gap: 14px; }
+      nav a { font-size: 12px; }
+      .hero h1 { font-size: 42px; }
+
+      .hero-card, .video-box, .cta-panel, .benefit-card {
+        padding: 24px;
+      }
+
+      .hero-buttons { display: grid; }
+      .btn { width: 100%; }
+
+      .sticky-mobile {
+        display: block;
+        position: fixed;
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        z-index: 70;
+        background: var(--gold2);
+        color: var(--black);
+        text-align: center;
+        padding: 15px;
+        border-radius: 999px;
+        font-weight: bold;
+        text-decoration: none;
+        box-shadow: 0 14px 35px rgba(0,0,0,0.28);
+      }
+
+      body { padding-bottom: 76px; }
+    }
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Amplify AI 房产营销",
+  "serviceType": "房地产数字营销",
+  "provider": {
+    "@type": "RealEstateAgent",
+    "name": "Edita Andrijasevic",
+    "telephone": "+6421765234",
+    "email": "edita.andrijasevic@blockhousebay.rh.co.nz",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 Sheridan Drive",
+      "addressLocality": "New Lynn",
+      "addressRegion": "Auckland",
+      "postalCode": "0600",
+      "addressCountry": "NZ"
+    },
+    "priceRange": "$$",
+    "image": [
+      "https://peterandedita.co.nz/images/edita-andrijasevic-raine-and-horne.webp",
+      "https://peterandedita.co.nz/images/edita-andrijasevic-helping-homeowners-sell-with-confidence-1400.webp"
+    ],
+    "@id": "https://peterandedita.co.nz/#realestateagent"
+  },
+  "areaServed": [
+    "Titirangi",
+    "Blockhouse Bay",
+    "Lynfield",
+    "New Lynn",
+    "Kelston",
+    "Green Bay",
+    "Glen Eden",
+    "Mount Roskill",
+    "New Windsor",
+    "Glendene",
+    "Avondale",
+    "West Auckland",
+    "Auckland"
+  ],
+  "url": "https://peterandedita.co.nz/zh-hans/amplify-property-marketing/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://peterandedita.co.nz/zh-hans/amplify-property-marketing/#webpage",
+  "url": "https://peterandedita.co.nz/zh-hans/amplify-property-marketing/",
+  "name": "Amplify™ AI 房产营销 | Edita Andrijasevic",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://peterandedita.co.nz/#website",
+    "name": "Edita Andrijasevic",
+    "url": "https://peterandedita.co.nz/zh-hans/"
+  },
+  "datePublished": "2026-05-04T09:00:00+12:00",
+  "dateModified": "2026-10-26T09:00:00+13:00",
+  "description": "与 Edita Andrijasevic 一起了解奥克兰房产营销：房屋展示、摄影、房产网站、Amplify 数字广告及买家跟进。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "房产营销应该预留多少预算？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "请中介提供一份分项报价，列明摄影、房产网站挂牌、数字广告以及其他任何推广费用。在批准推广方案之前，确认哪些项目已包含、哪些是可选项，以及营销费用与佣金之间的关系。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Amplify 会取代房产网站挂牌吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amplify 增加的是社交媒体和 Google 上的数字广告。应把它作为整体推广方案的一部分来讨论，与房产网站挂牌、房屋展示、摄影、看房和买家跟进相结合。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我应该要求提供哪些营销报告？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "问清楚包含哪些报告，以及多久收到一次。把广告覆盖人数和点击量，与房产咨询、看房、买家反馈和出价结合起来看。仅凭点击量，无法判断推广是否吸引到了认真的买家。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Amplify 能保证卖出更高价格或更快成交吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不能。最终结果除了取决于营销，还取决于房产本身、价格定位、买家需求、房屋展示、市场状况和谈判。已公布的组别统计数据，无法预测单套房屋的结果。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何开始与 Edita 规划我的推广方案？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "首先，从一次免费、无需承诺的书面房产市场评估（Appraisal）和售房咨询开始。评估内容包括预估的成交价格区间和近期可比成交，通常在上门查看房产后一到两天内提供。之后再讨论推广选项、预算和时间安排。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  /* Improve contrast on gold buttons */
+  a.btn:not(.btn-outline) {
+    background: #ffb200;
+    border-color: #ffb200;
+    color: #202020;
+  }
+
+  a.btn:not(.btn-outline):hover,
+  a.btn:not(.btn-outline):focus-visible {
+    background: #202020;
+    border-color: #202020;
+    color: #ffffff;
+  }
+</style>
+<style id="mobile-overflow-fix">
+  @media (max-width: 760px) {
+    .seo-footer { padding-left: 16px !important; padding-right: 16px !important; }
+    .seo-footer-inner, .seo-footer-link-grid { grid-template-columns: minmax(0, 1fr) !important; }
+    .seo-footer-inner > *, .seo-footer-card, .pe-footer-card, .footer-card, .contact-card, .content-card, .article { min-width: 0; max-width: 100%; box-sizing: border-box; }
+    .seo-footer-card, .pe-footer-card, .footer-card { padding: 24px 18px !important; }
+    .seo-footer h2, .pe-footer-card h2, .footer-card h2 { font-size: 24px !important; }
+    .seo-footer a, .seo-footer p, .seo-footer h2, .pe-footer-card *, .footer-card *, .contact-card *, .content-card *, article p, article a, .notice { overflow-wrap: break-word; }
+    table, .data-table, .cost-table { display: block !important; max-width: 100% !important; overflow-x: auto !important; }
+    .seo-footer-contact { grid-template-columns: minmax(0, 1fr) !important; }
+    [class*="grid"] > *, [class*="wrap"] > *, main article, .contact-method { min-width: 0; }
+    a[href^="mailto:"], .seo-footer-contact a, .contact-method a { overflow-wrap: anywhere; }
+    .brand, .brand-name { min-width: 0; flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="logo">Edita Andrijasevic</div>
+<nav>
+<a href="/zh-hans/">首页</a> <a href="/zh-hans/about-edita/">认识 Edita</a> <a href="#video">视频</a> <a href="#benefits">优势</a> <a href="/zh-hans/free-home-appraisal-west-auckland/">免费评估</a> <a href="tel:021765234">致电</a> <a href="/zh-hans/contact.html">联系</a>
+<a aria-label="View this page in English" class="language-switch" href="/amplify-property-marketing/" hreflang="en-NZ" lang="en-NZ">English</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-wrap">
+<div>
+<p class="eyebrow">Amplify™ AI 房产营销</p>
+<h1>借助 Raine &amp; Horne Amplify™（数字营销推广）做好奥克兰房产营销</h1>
+<p>Edita Andrijasevic 帮助奥克兰西区业主，根据房屋本身、潜在买家和可用预算来规划房产营销。Raine &amp; Horne Amplify™ 在房屋展示、摄影、房产网站和买家跟进的基础上，为推广增加精准的数字广告。</p>
+<div class="hero-highlight">
+          您的房子不应只是挂在网上，等着被人发现。它应该被主动推送给最有可能感兴趣的人。
+        </div>
+<div class="hero-buttons">
+<a class="btn" href="/zh-hans/free-home-appraisal-west-auckland/">获取免费评估</a> <a class="btn btn-outline" href="#video">观看视频</a>
+</div>
+</div>
+<aside class="hero-card">
+<h2>为什么 Amplify™ 很重要</h2>
+<p>
+          最合适的买家未必每天都在浏览房产网站。他们可能正在刷社交媒体、在 Google 上搜索、悄悄比较各个城区，或者在等待合适的房子出现。
+        </p>
+<div class="proof-list">
+<div class="proof-item"><span class="tick">✓</span><span>在网上触达更相关的买家群体</span></div>
+<div class="proof-item"><span class="tick">✓</span><span>让您的房产在常规房产网站之外脱颖而出</span></div>
+<div class="proof-item"><span class="tick">✓</span><span>针对不同买家群体制作多个广告版本</span></div>
+<div class="proof-item"><span class="tick">✓</span><span>将科技与本地策略和谈判相结合</span></div>
+</div>
+</aside>
+</div>
+</section>
+<section class="section white" id="marketing-strategy"><div class="section-wrap"><p class="eyebrow">规划整个推广方案</p><h2>在奥克兰卖房，有哪些主要的营销策略？</h2><p>一份有效的奥克兰房产营销计划，会结合切合实际的定价、良好的房屋展示、专业摄影、房产网站挂牌、精准的数字广告以及及时的买家跟进。具体组合应适合您的房产、城区、潜在买家和预算。Amplify™ 负责其中的数字广告部分；推广期间，咨询情况和看房反馈则有助于指导各项决策。</p><div class="benefit-grid"><div class="benefit-card"><h3>拍照前做好准备</h3><p>优先做好清洁、整理杂物、改善采光、提升街景外观，以及值得做的维修。在有助于清楚展示空间的地方使用房屋布置（Staging），而不是在没有明确目的的改善上花钱。</p><a href="/zh-hans/services/home-presentation-advice-west-auckland/">了解房屋展示建议</a></div><div class="benefit-card"><h3>清楚地展示房产</h3><p>通过专业摄影和准确的描述，说明房屋的格局和优势。可以讨论平面图或视频是否有助于潜在买家更好地了解这套房产。</p></div><div class="benefit-card"><h3>触达正在积极找房的买家</h3><p>确定包含哪些房产网站和挂牌选项。让价格定位和推广文案与房屋相符，方便买家判断是否值得预约看房。</p></div><div class="benefit-card"><h3>增加精准的数字广告</h3><p>Amplify™ 通过社交媒体和 Google 上的数字广告，在房产网站之外触达相关受众。推广上线前，请先确定推广套餐和预算。</p></div><div class="benefit-card"><h3>跟进有意向的买家</h3><p>讨论如何联系数据库中合适的买家，以及开放日（Open Home）、私人看房和后续跟进的安排。解答买家的疑问、了解买家的顾虑，能把营销推广与出价环节衔接起来。</p><a href="/zh-hans/services/real-estate-negotiation-support/">了解谈判支持</a></div><div class="benefit-card"><h3>查看反馈并及时调整</h3><p>结合广告投放情况，查看咨询量、看房人数、买家反馈和出价。讨论房屋展示、定价或推广方案是否需要调整。</p><a href="/zh-hans/sold.html">查看部分已售房产</a></div></div><div class="hero-buttons"><a class="btn" href="/zh-hans/free-home-appraisal-west-auckland/">讨论您的房产营销计划</a></div><p class="disclaimer">服务信息由 Edita Andrijasevic 提供。更新于2026年10月26日。</p></div></section><section aria-label="Amplify 业绩亮点" class="stats">
+<div class="stats-wrap">
+<div class="stat-card">
+<strong>15 天</strong> <span>报告分析显示，房源进入 Under Offer（已接受出价）阶段的时间缩短*</span>
+</div>
+<div class="stat-card">
+<strong>$2,436</strong> <span>Amplify 组别中，平均成交价高出平均挂牌价的金额*</span>
+</div>
+<div class="stat-card">
+<strong>70.7% vs 68.3%</strong> <span>报告的成交率：使用 Amplify 与未使用 Amplify 的房源对比*</span>
+</div>
+</div>
+</section>
+<section class="section black" id="video">
+<div class="section-wrap">
+<p class="eyebrow">运作方式</p>
+<div class="video-box">
+<h2>观看 Amplify™ 如何运作</h2>
+<p>
+          了解 Raine &amp; Horne 的 Amplify™ 技术，如何帮助您的房产通过各类数字渠道触达更多相关买家。
+        </p>
+<div class="video-frame">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/DkKp8I__4mI?rel=0" title="Raine &amp; Horne Amplify 房产营销如何运作">
+</iframe>
+</div>
+</div>
+</div>
+</section>
+<section class="section white" id="benefits">
+<div class="section-wrap">
+<p class="eyebrow">卖家优势</p>
+<h2>Amplify 如何配合您整体的营销计划</h2>
+<p>
+        买家的行为各不相同。家庭买家、房产投资者、首次置业者、打算翻新的买家和换小房的买家，可能会注意到同一套房产的不同之处。Amplify™ 帮助您的房子吸引更多相关的买家群体。
+      </p>
+<div class="benefit-grid">
+<div class="benefit-card">
+<h3>找到别人可能错过的买家</h3>
+<p>
+            甚至在他们上房产网站搜索之前，就触达可能对您的房产感兴趣的人。
+          </p>
+</div>
+<div class="benefit-card">
+<h3>在网上脱颖而出</h3>
+<p>
+            您的房产可以出现在 Google、Facebook、Instagram 及其他数字渠道上，而不仅仅是在房源网站上。
+          </p>
+</div>
+<div class="benefit-card">
+<h3>营造更充分的竞争</h3>
+<p>
+            更相关的曝光，有助于在推广期间带来更积极的咨询和看房，并增强买家信心。
+          </p>
+</div>
+</div>
+<div class="cta-panel">
+<div>
+<h2>考虑卖房吗？</h2>
+<p>
+            问问 Edita，Amplify™ 可以如何帮助您的房产触达更多合适的买家。
+          </p>
+</div>
+<a class="btn" href="/zh-hans/free-home-appraisal-west-auckland/">获取免费评估</a>
+</div>
+<p class="disclaimer">*Raine &amp; Horne 公布了一项针对2024年1月至2025年8月期间 1,366 个住宅房源的分析。销售周期从首次投放广告起算，至进入 Under Offer（已接受出价）阶段为止。在 Amplify 组别中，所报告的平均挂牌价为 $718,106，平均成交价为 $720,542；这一差额并非经测算由 Amplify 带来的价格提升。以上均为组别整体结果，并非 Edita 个人的业绩，也不代表对您房屋的预测。<a href="https://www.raineandhorne.co.nz/amplify">查看数据来源及研究方法</a>。实际结果因房产、定价、房屋展示和市场状况而异。Amplify 不保证成交、成交价格或成交时间。Amplify™ 是 Raine &amp; Horne (Holdings) Pty Ltd 的注册商标。依据《2008年房地产中介法》（REAA 2008）持牌执业。</p>
+</div>
+</section>
+<section class="section white" id="related-services"><div class="section-wrap">
+<p class="eyebrow">相关服务</p>
+<h2>更多房产中介服务</h2>
+<div class="benefit-grid">
+<div class="benefit-card">
+<h3><a href="/zh-hans/property-auctions-west-auckland/" style="color:inherit; text-decoration:none;">房产拍卖</a></h3>
+<p>拍卖推广方案，适合可能吸引多位买家竞价的房产，通过竞价争取最佳价格。</p>
+<p><a href="/zh-hans/property-auctions-west-auckland/" style="color:#9b6b00; font-weight:900; text-decoration:underline;">了解更多</a></p>
+</div>
+<div class="benefit-card">
+<h3><a href="/zh-hans/services/selling-your-home-west-auckland/" style="color:inherit; text-decoration:none;">奥克兰西区卖房服务</a></h3>
+<p>全程卖房服务，从首次评估、售前准备，一直到交割。</p>
+<p><a href="/zh-hans/services/selling-your-home-west-auckland/" style="color:#9b6b00; font-weight:900; text-decoration:underline;">了解更多</a></p>
+</div>
+<div class="benefit-card">
+<h3><a href="/zh-hans/property-deadline-sale-west-auckland/" style="color:inherit; text-decoration:none;">截止日期出售建议</a></h3>
+<p>设定书面出价的截止日期，不公开竞价，并可接受附带条件的出价。</p>
+<p><a href="/zh-hans/property-deadline-sale-west-auckland/" style="color:#9b6b00; font-weight:900; text-decoration:underline;">了解更多</a></p>
+</div>
+<div class="benefit-card">
+<h3><a href="/zh-hans/services/open-home-strategy-west-auckland/" style="color:inherit; text-decoration:none;">开放日策略</a></h3>
+<p>开放日和私人看房如何规划、执行和跟进。</p>
+<p><a href="/zh-hans/services/open-home-strategy-west-auckland/" style="color:#9b6b00; font-weight:900; text-decoration:underline;">了解更多</a></p>
+</div>
+<div class="benefit-card">
+<h3><a href="/zh-hans/services/multi-offer-management-west-auckland/" style="color:inherit; text-decoration:none;">多方出价管理</a></h3>
+<p>当多位买家同时出价时，提供公平、清晰的处理流程。</p>
+<p><a href="/zh-hans/services/multi-offer-management-west-auckland/" style="color:#9b6b00; font-weight:900; text-decoration:underline;">了解更多</a></p>
+</div>
+<div class="benefit-card">
+<h3><a href="/zh-hans/services/real-estate-negotiation-support/" style="color:inherit; text-decoration:none;">售房谈判建议</a></h3>
+<p>协助处理出价、附加条件、还价及交割时间安排。</p>
+<p><a href="/zh-hans/services/real-estate-negotiation-support/" style="color:#9b6b00; font-weight:900; text-decoration:underline;">了解更多</a></p>
+</div>
+</div>
+<p style="margin-top:26px; font-weight:800;"><a href="/zh-hans/#services" style="color:#9b6b00; font-weight:900; text-decoration:underline;">查看 Edita 的全部卖房服务</a></p>
+</div></section>
+<section class="section white" id="marketing-faq"><div class="section-wrap"><h2>房产营销费用、报告与后续步骤</h2><h3>房产营销应该预留多少预算？</h3><p>请中介提供一份分项报价，列明摄影、房产网站挂牌、数字广告以及其他任何推广费用。在批准推广方案之前，确认哪些项目已包含、哪些是可选项，以及营销费用与佣金之间的关系。</p><h3>Amplify 会取代房产网站挂牌吗？</h3><p>Amplify 增加的是社交媒体和 Google 上的数字广告。应把它作为整体推广方案的一部分来讨论，与房产网站挂牌、房屋展示、摄影、看房和买家跟进相结合。</p><h3>我应该要求提供哪些营销报告？</h3><p>问清楚包含哪些报告，以及多久收到一次。把广告覆盖人数和点击量，与房产咨询、看房、买家反馈和出价结合起来看。仅凭点击量，无法判断推广是否吸引到了认真的买家。</p><h3>Amplify 能保证卖出更高价格或更快成交吗？</h3><p>不能。最终结果除了取决于营销，还取决于房产本身、价格定位、买家需求、房屋展示、市场状况和谈判。已公布的组别统计数据，无法预测单套房屋的结果。</p><h3>如何开始与 Edita 规划我的推广方案？</h3><p>首先，从一次免费、无需承诺的书面房产市场评估（Appraisal）和售房咨询开始。评估内容包括预估的成交价格区间和近期可比成交，通常在上门查看房产后一到两天内提供。之后再讨论推广选项、预算和时间安排。</p></div></section></main>
+<style>
+  .seo-footer{
+    background:#202020 !important;
+    color:#ffffff !important;
+    padding:54px 20px !important;
+  }
+
+  .seo-footer-inner{
+    max-width:1220px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+    align-items:stretch;
+  }
+
+  .seo-footer-card{
+    background:#292929;
+    border:1px solid rgba(255,255,255,0.10);
+    border-radius:24px;
+    padding:32px;
+    box-shadow:0 18px 45px rgba(0,0,0,0.18);
+  }
+
+  .seo-footer h2{
+    color:#ffffff !important;
+    font-size:clamp(28px,3vw,42px);
+    line-height:1.1;
+    margin:0 0 16px;
+    letter-spacing:-0.8px;
+  }
+
+  .seo-footer h3{
+    color:#ffffff !important;
+    font-size:20px;
+    margin:0 0 14px;
+  }
+
+  .seo-footer p{
+    color:#eeeeee !important;
+    line-height:1.65;
+    margin:0 0 14px;
+  }
+
+  .seo-footer .small{
+    font-size:13px;
+    color:#cccccc !important;
+  }
+
+  .seo-footer-gold{
+    color:#ffb200 !important;
+  }
+
+  .seo-footer-contact{
+    margin-top:22px;
+    display:grid;
+    gap:10px;
+  }
+
+  .seo-footer-contact a{
+    color:#ffb200 !important;
+    font-weight:800 !important;
+    text-decoration:none !important;
+  }
+
+  .seo-footer-contact a:hover{
+    color:#ffffff !important;
+  }
+
+  .seo-footer-link-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+  }
+
+  .seo-footer-links a{
+    display:block;
+    color:#ffb200 !important;
+    font-weight:800 !important;
+    text-decoration:none !important;
+    margin-bottom:10px;
+    line-height:1.35;
+  }
+
+  .seo-footer-links a:hover{
+    color:#ffffff !important;
+  }
+
+  .seo-footer .seo-footer-contact a.seo-footer-cta{
+    background:#ffb200 !important;
+    color:#202020 !important;
+    font-weight:900 !important;
+    text-align:center !important;
+    min-height:52px !important;
+    padding:13px 24px !important;
+    border-radius:999px !important;
+    display:inline-flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+  }
+
+  .seo-footer .seo-footer-contact a.seo-footer-cta:hover{
+    background:#ffffff !important;
+    color:#202020 !important;
+  }
+
+  @media(max-width:900px){
+    .seo-footer-inner{
+      grid-template-columns:1fr;
+    }
+
+    .seo-footer-link-grid{
+      grid-template-columns:1fr;
+    }
+
+    .seo-footer-card{
+      padding:26px;
+    }
+  }
+</style>
+<footer class="seo-footer">
+<div class="seo-footer-inner">
+<div class="seo-footer-card">
+<h2>Edita Andrijasevic | Raine <span class="seo-footer-gold">&amp;</span> Horne</h2>
+<p>
+        运用更聪明的房产营销、以买家为中心的推广、Raine &amp; Horne Amplify 和本地售房策略，帮助奥克兰西区业主吸引更多买家关注。
+      </p>
+<p class="small">
+        Raine &amp; Horne Amplify 是 Edita 房产营销方式的一部分。本页面提供的是一般性的房地产营销信息和售房指导。
+      </p>
+<p class="small">
+        服务区域：Titirangi、Blockhouse Bay、Lynfield、New Lynn、Kelston、Green Bay、Glen Eden、Mount Roskill、New Windsor、Glendene、Avondale 及奥克兰西区周边区域。
+      </p>
+<div class="seo-footer-contact">
+<a href="tel:+6421765234">021 765 234</a> <a href="mailto:edita.andrijasevic@blockhousebay.rh.co.nz">edita.andrijasevic@blockhousebay.rh.co.nz</a> <a class="seo-footer-cta" href="/zh-hans/#request-appraisal">预约免费评估</a>
+</div>
+</div>
+<div class="seo-footer-card">
+<div class="seo-footer-link-grid">
+<div class="seo-footer-links">
+<h3>免费市场评估</h3>
+<a href="/zh-hans/free-home-appraisal-titirangi/">Titirangi</a> <a href="/zh-hans/free-home-appraisal-blockhouse-bay/">Blockhouse Bay</a> <a href="/zh-hans/free-home-appraisal-lynfield/">Lynfield</a> <a href="/zh-hans/free-home-appraisal-new-lynn/">New Lynn</a> <a href="/zh-hans/free-home-appraisal-kelston/">Kelston</a> <a href="/zh-hans/free-home-appraisal-green-bay/">Green Bay</a> <a href="/zh-hans/free-home-appraisal-glen-eden/">Glen Eden</a> <a href="/zh-hans/free-home-appraisal-mount-roskill/">Mount Roskill</a> <a href="/zh-hans/free-home-appraisal-new-windsor/">New Windsor</a> <a href="/zh-hans/free-home-appraisal-glendene/">Glendene</a> <a href="/zh-hans/free-home-appraisal-avondale/">Avondale</a>
+</div>
+<div class="seo-footer-links">
+<h3>卖家指南</h3>
+<a href="/zh-hans/amplify-property-marketing/">Raine &amp; Horne Amplify</a> <a href="/zh-hans/articles/best-real-estate-agent-titirangi.html">Titirangi 最佳中介</a> <a href="/zh-hans/articles/best-real-estate-agent-blockhouse-bay.html">Blockhouse Bay 最佳中介</a> <a href="/zh-hans/articles/best-real-estate-agent-lynfield.html">Lynfield 最佳中介</a> <a href="/zh-hans/articles/best-time-to-sell-west-auckland.html">最佳出售时机</a> <a href="/zh-hans/articles/prepare-home-for-sale-auckland.html">房屋出售准备</a> <a href="/zh-hans/contact.html">联系</a> <a href="/zh-hans/privacy-policy.html">隐私政策</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<a class="sticky-mobile" href="/zh-hans/free-home-appraisal-west-auckland/">获取免费评估</a>
+</body>
+</html>
