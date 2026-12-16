@@ -1,4 +1,4 @@
-/* Checks the name, phone and email on enquiry forms marked data-enquiry-checks
+/* Checks the name, phone, email and property address on enquiry forms marked data-enquiry-checks
    before /js/formspree-redirect.js sends them. It only catches typos, junk and
    obvious fake details; it cannot prove a number or mailbox really exists. */
 (function () {
@@ -48,7 +48,7 @@
       if (d.length < 8 || d.length > 15) return fake;
     } else if (/^02/.test(d)) {
       if (d.length < 9 || d.length > 11) return 'Please check your mobile number, for example 021 123 4567.';
-    } else if (/^0[3679]/.test(d)) {
+    } else if (/^0[34679]/.test(d)) {
       if (d.length !== 9) return 'Please check your phone number, for example 09 123 4567.';
     } else {
       return 'Please include the area or mobile code, for example 09 or 021.';
@@ -69,7 +69,15 @@
     return '';
   }
 
-  var checks = { name: checkName, phone: checkPhone, email: checkEmail };
+  function checkAddress(value) {
+    var v = value.trim();
+    if (!v) return '';
+    if (/https?:|www\.|@/i.test(v)) return 'Please enter the property address only.';
+    if (v.length < 6) return 'Please enter the full property address, for example 12 Example Road, Titirangi.';
+    return '';
+  }
+
+  var checks = { name: checkName, phone: checkPhone, email: checkEmail, property_address: checkAddress };
 
   function run(field) {
     var check = checks[field.name];
