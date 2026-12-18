@@ -47,7 +47,8 @@ const soldProperties = [
     image: "https://d3g1fm0n641hm7.cloudfront.net/properties/6650/182287238__1768271317-68166-SOLD-15-127BoundaryRoad.jpg",
     alt: "15/127 Boundary Road Blockhouse Bay sold property photo",
     summary: "A successful Blockhouse Bay downsizer result in Royalle Sunset Villas, highlighting security, comfort and low-maintenance living.",
-    url: "https://www.raineandhorne.co.nz/blockhousebay/properties/15-127-boundary-road-blockhouse-bay-1041-auckland"
+    url: "https://www.oneroof.co.nz/property/auckland/blockhouse-bay/15-127-boundary-road/RGmon",
+    linkLabel: "View on OneRoof"
   },
   {
     label: "Lynfield family result",
@@ -121,7 +122,7 @@ function createSoldCard(property) {
         <div class="meta">${property.details}</div>
         <div class="price-line">${property.status}</div>
         <p>${property.summary}</p>
-        <a class="btn btn-primary" href="${property.url}" target="_blank" rel="noopener">View on Raine &amp; Horne</a>
+        <a class="btn btn-primary" href="${property.url}" target="_blank" rel="noopener">${property.linkLabel || "View on Raine &amp; Horne"}</a>
       </div>
     </article>
   `;
