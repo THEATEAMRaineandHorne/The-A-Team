@@ -62,3 +62,30 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addCalculatorLink, {once:true});
   else addCalculatorLink();
 })();
+
+
+// Appraisal engagement only; never read form fields or financial inputs.
+(function () {
+  'use strict';
+  var match = location.pathname.match(/^\/(zh-hans\/)?free-home-appraisal-(new-lynn|titirangi|blockhouse-bay|lynfield|green-bay|glen-eden|kelston|new-windsor|avondale|glendene|mount-roskill)(?:\/index\.html|\/)?$/);
+  if (!match) return;
+  var suburb = match[2];
+  var language = match[1] ? 'zh-Hans' : 'en-NZ';
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a[href]');
+    if (!link || typeof window.gtag !== 'function') return;
+    var url = new URL(link.href, location.href);
+    if (url.origin !== location.origin) return;
+    var path = url.pathname.replace(/^\/zh-hans\//, '/').replace(/\/index\.html$/, '/').replace(/\/$/, '');
+    var eventName;
+    if (path === '/Sample_Property_Appraisal_Edita_Universal.pdf') eventName = 'sample_appraisal_view';
+    else if (path === '/market-reports/' + suburb) eventName = 'market_report_click';
+    else if (url.pathname.replace(/index\.html$/, '').replace(/\/$/, '') === location.pathname.replace(/index\.html$/, '').replace(/\/$/, '') && url.hash === '#request-appraisal') eventName = 'appraisal_cta_click';
+    else if (path === '/property-selling-costs-calculator') eventName = 'selling_calculator_click';
+    if (eventName) window.gtag('event', eventName, {
+      appraisal_suburb: suburb,
+      appraisal_language: language,
+      link_placement: link.closest('header, nav') ? 'navigation' : link.closest('footer') ? 'footer' : link.closest('#sample-property-appraisal') ? 'sample_section' : 'content'
+    });
+  });
+})();
