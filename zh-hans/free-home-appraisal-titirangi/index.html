@@ -1048,6 +1048,15 @@
     .brand, .brand-name { min-width: 0; flex-wrap: wrap; }
   }
 </style>
+<style>
+#titirangi-market-snapshot{padding:48px 0;}
+#titirangi-market-snapshot .container{box-sizing:border-box;max-width:100%;min-width:0;}
+#titirangi-market-snapshot .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+#titirangi-market-snapshot .card{min-width:0;overflow-wrap:anywhere;}
+#titirangi-market-snapshot .card h3{font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.2;color:#886000;margin-bottom:8px;}
+#titirangi-market-snapshot .btn{white-space:normal;max-width:100%;box-sizing:border-box;}
+@media(max-width:980px){#titirangi-market-snapshot .grid-3{grid-template-columns:1fr;}#titirangi-market-snapshot{padding:32px 0;}}
+</style>
 </head>
 <body>
 <div class="topbar">
@@ -1168,7 +1177,7 @@
 <section id="titirangi-market-snapshot" aria-labelledby="titirangi-snapshot-heading">
 <div class="container"><div class="section-title"><h2 id="titirangi-snapshot-heading">Titirangi 房产市场概览</h2></div>
 <div class="grid-3"><div class="card" style="text-align:center;"><h3>$1,035,000</h3><p>成交价中位数</p></div><div class="card" style="text-align:center;"><h3>44.5</h3><p>成交天数中位数</p></div><div class="card" style="text-align:center;"><h3>198</h3><p>成交套数</p></div></div>
-<p style="margin-top:18px;">数据来源：REINZ，截至2026年11月30日的12个月。</p><p>社区成交价中位数并不代表您房屋的具体价值。日照、景观、车道通行条件及房屋状况均会影响买家的报价。</p><p><a href="/zh-hans/market-reports/titirangi/">查看 Titirangi 完整市场报告</a></p>
+<p style="margin-top:18px;">数据来源：REINZ，截至2026年11月30日的12个月。</p><p>社区成交价中位数并不代表您房屋的具体价值。日照、景观、车道通行条件及房屋状况均会影响买家的报价。</p><p><a class="btn btn-primary" href="/zh-hans/market-reports/titirangi/">查看 Titirangi 完整市场报告</a></p>
 </div></section>
 <section class="highlight" id="sample-property-appraisal" aria-labelledby="sample-appraisal-heading">
 <div class="container"><div class="grid-2"><div>
