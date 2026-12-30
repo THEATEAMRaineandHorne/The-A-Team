@@ -37,3 +37,28 @@
     });
   });
 })();
+
+
+// Shared calculator navigation; independent of analytics consent or network delivery.
+(function () {
+  function addCalculatorLink() {
+    var zh = /^zh(?:-|$)/i.test(document.documentElement.lang) || location.pathname.indexOf('/zh-hans/') === 0;
+    var href = (zh ? '/zh-hans/' : '/') + 'property-selling-costs-calculator/';
+    if (location.pathname.replace(/index\.html$/, '').replace(/\/$/, '') === href.replace(/\/$/, '')) return;
+    var nav = document.querySelector('header nav') || document.querySelector('nav.nav') || document.querySelector('nav[aria-label="Main navigation"]');
+    if (!nav) return;
+    var existing = Array.prototype.some.call(nav.querySelectorAll('a[href]'), function (a) {
+      return a.origin === location.origin && a.pathname.replace(/\/$/, '') === href.replace(/\/$/, '');
+    });
+    if (existing) return;
+    var target = nav.querySelector('.nav-services .dropdown-menu') || nav.querySelector('.nav-links') || nav;
+    var link = document.createElement('a');
+    link.href = href;
+    link.textContent = zh ? '免费卖房费用计算器' : 'Selling Costs Calculator';
+    var language = target.querySelector('a[hreflang]');
+    if (language && language.parentNode === target) target.insertBefore(link, language);
+    else target.appendChild(link);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addCalculatorLink, {once:true});
+  else addCalculatorLink();
+})();
